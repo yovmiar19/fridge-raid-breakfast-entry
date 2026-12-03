@@ -29,9 +29,14 @@ Ingredients (1 serving):
 """
 
 def main() -> None:
+    # The gate allows 1-1000 UTF-8 characters; refuse to write an entry
+    # that could never pass it, instead of silently shipping bad output.
+    if not 1 <= len(RECIPE) <= 1000:
+        raise SystemExit(f"entry is {len(RECIPE)} chars, must be 1-1000")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(RECIPE)
+    print(f"wrote /output/entry.txt ({len(RECIPE)} chars)")
 
 if __name__ == "__main__":
     main()
