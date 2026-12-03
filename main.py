@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fridge Raid Breakfast entry.
+"""Snooze-Button Stack entry.
 
 Writes one complete recipe (a 10-minute, high-protein student breakfast)
 to /output/entry.txt. Deterministic: the recipe text below is the entry,
@@ -8,24 +8,25 @@ written verbatim.
 
 import os
 
-RECIPE = """The Fridge-Raid Scramble — 10 minutes, 1 pan, ~38 g protein
+RECIPE = """Snooze-Button Stack: chilli-cheese eggs on cool yogurt toast
+10 minutes, 1 pan, ~45 g protein
 
 Ingredients (1 serving):
 - 2 eggs
-- 1 slice bread
+- 2 slices bread
 - 150 g Greek yogurt
 - 30 g cheddar, grated
 - 100 g frozen mixed veg
-- 1 tsp butter or oil
-- Salt, pepper and a pinch of chilli flakes
+- 1 tsp butter
+- Salt, pepper, 1/4 tsp chilli flakes
 
-1. Boil the kettle. Tip the frozen veg into a bowl, cover with boiling water, leave 2 minutes, then drain.
-2. Toast the bread in a dry pan over medium heat, 1 minute a side, then set aside.
-3. Melt the butter in the same pan. Crack in the eggs with a pinch of salt and scramble gently for 2 minutes until just set and still creamy.
-4. Stir in the drained veg and half the cheddar; cook 1 more minute until the cheese melts.
-5. Pile the scramble onto the toast, scatter the rest of the cheddar on top, and spoon the yogurt alongside with pepper and chilli flakes.
+1. Toast the bread in a dry pan over medium heat, 1 minute a side. Put on a plate.
+2. Melt the butter in the same pan with the chilli. Add the veg straight from frozen and fry 3 minutes, stirring, until hot and dry.
+3. Meanwhile, season the yogurt with salt and pepper and spread it thickly over both toasts.
+4. Crack the eggs into the veg with a pinch of salt and scramble gently for 2 minutes until just set. Off the heat, stir in half the cheddar.
+5. Pile the eggs onto the yogurt toast and scatter over the rest of the cheddar.
 
-~38 g protein per serving: eggs 12 g + yogurt 15 g + cheddar 7 g + bread 4 g.
+~45 g protein: eggs 12 g + yogurt 15 g + cheddar 7 g + bread 8 g + veg 3 g = ~45 g.
 """
 
 def main() -> None:
